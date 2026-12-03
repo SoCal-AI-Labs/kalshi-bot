@@ -1,0 +1,33 @@
+kalshi-bot — provenance and acknowledgments
+
+This project is an independent implementation licensed under MIT. The following
+repositories were reviewed for architectural ideas. No source code was copied or
+vendored into the distributed Python package. Reference archives, if kept locally, belong in the ignored `_ref/` directory.
+Upstream LICENSE files should remain intact there.
+
+1. kalshi-trading-bot
+   https://github.com/Viprasol-Tech/kalshi-trading-bot
+   Reviewed snapshot: e766747 (main archive, 2026-11-26)
+   Verified: LICENSE contains the MIT License.
+   Ideas: modular client/auth/config, RSA-PSS key authentication, demo and dry-run.
+
+2. kalshi-ai-trading-bot
+   https://github.com/ryanfrigo/kalshi-ai-trading-bot
+   Reviewed snapshot: 5d7b70a (main archive, 2026-11-26)
+   Verified: LICENSE contains the MIT License.
+   Ideas: equity-based daily-loss and drawdown state, durable SQLite journaling.
+
+3. kalshi-mcp-server
+   https://github.com/cejor6/kalshi-mcp-server
+   Reviewed snapshot: 15da616 (main archive, 2026-11-26)
+   Verified: LICENSE contains the MIT License.
+   Ideas: non-bypassable admission path, explicit trading enablement, hard USD
+   budgets, and reserving risk before submitting an order.
+
+API protocol details were checked against official documentation at
+https://docs.kalshi.com/ on 2026-11-26. The implementation was written from those
+protocol descriptions; documentation code samples were not copied.
+
+No code from Kalshi/kalshi-starter-code-python was used. If future contributions
+copy any MIT-licensed implementation, retain the original copyright and complete
+license notice with the copied material and update this NOTICE accordingly.
